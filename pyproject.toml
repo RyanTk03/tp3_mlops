@@ -1,0 +1,16 @@
+[project]
+name = "churn-cml"
+version = "0.1.0"
+description = "Add your description here"
+readme = "README.md"
+requires-python = ">=3.13"
+dependencies = [
+    "imbalanced-learn>=0.14,<0.15",
+    "joblib>=1.4",
+    "matplotlib>=3.7",
+    "numpy>=2,<3",
+    "pandas>=2,<3",
+    "scikit-learn>=1.7,<1.8",
+    "scipy>=1.11,<2",
+    "seaborn>=0.12",
+]
